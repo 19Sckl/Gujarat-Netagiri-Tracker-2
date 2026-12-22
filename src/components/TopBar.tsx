@@ -34,14 +34,19 @@ export function TopBar({ t, activeView, onNavigate, onToggleLanguage }: TopBarPr
   return (
     <header className="sticky top-0 z-40 bg-[#FBF9F5]/95 backdrop-blur-sm border-b border-[#E2DDD3]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-6">
-        {/* Zone 1: Single-element brand wordmark */}
-        <button
-          type="button"
-          onClick={() => handleSelect('lookup')}
-          className="font-serif text-lg sm:text-xl font-semibold tracking-tight text-[#0F172A] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C26D1F] rounded-sm"
-        >
-          {t.brandTitle}
-        </button>
+        {/* Zone 1: Brand wordmark + creator credit */}
+        <div className="flex flex-col lg:flex-row lg:items-baseline lg:gap-2.5 shrink-0 min-w-0">
+          <button
+            type="button"
+            onClick={() => handleSelect('lookup')}
+            className="font-serif text-lg sm:text-xl font-semibold tracking-tight text-[#0F172A] leading-tight whitespace-nowrap shrink-0 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C26D1F] rounded-sm"
+          >
+            {t.brandTitle}
+          </button>
+          <span className="text-[11px] font-medium text-[#64748B] leading-tight whitespace-nowrap shrink-0">
+            Built by Aarya Sheth
+          </span>
+        </div>
 
         {/* Zone 2: Concise single-line navigation links */}
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-[#475569]" aria-label="Primary">

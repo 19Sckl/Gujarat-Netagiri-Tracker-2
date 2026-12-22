@@ -166,10 +166,27 @@ export function RepresentativeCard({
         sourceLabel: `${translateRtiStatus(e.status, lang)} RTI`,
         sourceUrl: e.sourceUrl,
       }));
-    const fromSeed = rep.funds.projects.map((p) => ({
-      ...p,
-      sourceLabel: p.schemeTag ? `${p.schemeTag} · ${p.sourceType}` : p.sourceType,
-    }));
+    const fromSeed = rep.funds.projects.map((p) => {
+      const scopeText =
+        p.scopeLabel === 'municipal_share'
+          ? lang === 'gu'
+            ? 'મ્યુનિસિપલ હિસ્સો'
+            : 'Municipal Share'
+          : p.scopeLabel === 'district_share'
+          ? lang === 'gu'
+            ? 'જિલ્લા હિસ્સો'
+            : 'District Share'
+          : p.scopeLabel === 'local'
+          ? lang === 'gu'
+            ? 'સ્થાનિક કામ'
+            : 'Local Work'
+          : null;
+      const parts = [p.schemeTag, scopeText, p.sourceType].filter(Boolean);
+      return {
+        ...p,
+        sourceLabel: parts.join(' · '),
+      };
+    });
     return [...fromRti, ...fromSeed];
   }, [lang, rep.funds.projects, rtiEntries]);
 

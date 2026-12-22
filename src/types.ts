@@ -38,6 +38,7 @@ export interface ProjectRecord {
   year: string;
   sourceType: 'Official' | 'RTI Verified' | 'Imported' | 'Public Record';
   schemeTag?: 'MPLADS' | 'MLALAD' | 'State / Municipal Work';
+  scopeLabel?: 'local' | 'municipal_share' | 'district_share';
   sourceUrl?: string;
 }
 

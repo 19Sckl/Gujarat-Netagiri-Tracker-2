@@ -22,7 +22,7 @@ import {
 } from './gujaratResearchBundle';
 import {
   GUJARAT_MLALAD_STATE_AUDIT,
-  MLA_DOCUMENTED_WORKS_BY_AC,
+  getDocumentedWorksForSeat,
 } from './gujaratDevelopmentData';
 
 const PRS_MLA_URL = 'https://prsindia.org/mlatrack?state=Gujarat';
@@ -859,9 +859,11 @@ const SEAT_UPDATES_2026: Record<number, SeatUpdate2026> = {
     roleNoteGu: '૨૩ નવેમ્બર ૨૦૨૪ પેટા-ચૂંટણી વિજેતા · વાવ-થરાદ જિલ્લો (ઓક્ટોબર ૨૦૨૫થી)',
     electionResult: {
       electionYear: 2024,
+      winnerVotes: 92176,
       runnerUpName: 'Gulabsinh Rajput',
       runnerUpParty: 'INC',
       marginVotes: 2442,
+      voteSharePercent: 42.02,
       turnoutPercent: 70.55,
       stateAverageTurnoutPercent: GUJARAT_STATE_TURNOUT_2022,
       sourceName: 'ECI 2024 By-Election',
@@ -883,9 +885,11 @@ const SEAT_UPDATES_2026: Record<number, SeatUpdate2026> = {
     roleNoteGu: 'કરસનભાઈ સોલંકીના નિધન બાદ ૨૩ જૂન ૨૦૨૫ પેટા-ચૂંટણી વિજેતા',
     electionResult: {
       electionYear: 2025,
+      winnerVotes: 99742,
       runnerUpName: 'Ramesh Chavda',
       runnerUpParty: 'INC',
       marginVotes: 39452,
+      voteSharePercent: 59.39,
       turnoutPercent: 57.9,
       stateAverageTurnoutPercent: GUJARAT_STATE_TURNOUT_2022,
       sourceName: 'ECI 2025 By-Election',
@@ -903,10 +907,11 @@ const SEAT_UPDATES_2026: Record<number, SeatUpdate2026> = {
     roleNoteGu: 'INCમાંથી રાજીનામું આપ્યા બાદ ૪ જૂન ૨૦૨૪ પેટા-ચૂંટણીમાં BJPમાંથી વિજેતા',
     electionResult: {
       electionYear: 2024,
+      winnerVotes: 74759,
       runnerUpName: 'Dinesh Patel',
       runnerUpParty: 'INC',
       marginVotes: 56228,
-      turnoutPercent: 64.5,
+      turnoutPercent: 64.0,
       stateAverageTurnoutPercent: GUJARAT_STATE_TURNOUT_2022,
       sourceName: 'ECI 2024 By-Election',
       sourceUrl: ECI_RESULTS_URL,
@@ -931,10 +936,11 @@ const SEAT_UPDATES_2026: Record<number, SeatUpdate2026> = {
     roleNoteGu: 'કેબિનેટ મંત્રી (ઓક્ટોબર ૨૦૨૫) · જૂન ૨૦૨૪ પેટા-ચૂંટણી વિજેતા',
     electionResult: {
       electionYear: 2024,
+      winnerVotes: 133163,
       runnerUpName: 'Odedara Raju Bhima',
       runnerUpParty: 'INC',
       marginVotes: 116808,
-      turnoutPercent: 0,
+      turnoutPercent: 57.99,
       stateAverageTurnoutPercent: GUJARAT_STATE_TURNOUT_2022,
       sourceName: 'ECI 2024 By-Election',
       sourceUrl: buildAssemblyWikiUrl('Porbandar'),
@@ -952,10 +958,12 @@ const SEAT_UPDATES_2026: Record<number, SeatUpdate2026> = {
     roleNoteGu: 'INCમાંથી રાજીનામું આપ્યા બાદ જૂન ૨૦૨૪ પેટા-ચૂંટણીમાં BJPમાંથી વિજેતા',
     electionResult: {
       electionYear: 2024,
+      winnerVotes: 82017,
       runnerUpName: 'Haribhai Govindbhai Kansagara',
       runnerUpParty: 'INC',
       marginVotes: 31016,
-      turnoutPercent: 0,
+      voteSharePercent: 60.03,
+      turnoutPercent: 53.93,
       stateAverageTurnoutPercent: GUJARAT_STATE_TURNOUT_2022,
       sourceName: 'ECI 2024 By-Election',
       sourceUrl: buildAssemblyWikiUrl('Manavadar'),
@@ -972,6 +980,7 @@ const SEAT_UPDATES_2026: Record<number, SeatUpdate2026> = {
     roleNoteGu: 'ભૂપેન્દ્રભાઈ ભાયાણીના રાજીનામા બાદ ૨૩ જૂન ૨૦૨૫ પેટા-ચૂંટણી વિજેતા',
     electionResult: {
       electionYear: 2025,
+      winnerVotes: 75942,
       runnerUpName: 'Kirit Patel',
       runnerUpParty: 'BJP',
       marginVotes: 17554,
@@ -1009,10 +1018,12 @@ const SEAT_UPDATES_2026: Record<number, SeatUpdate2026> = {
     roleNoteGu: 'INCમાંથી રાજીનામું આપ્યા બાદ જૂન ૨૦૨૪ પેટા-ચૂંટણીમાં BJPમાંથી વિજેતા',
     electionResult: {
       electionYear: 2024,
+      winnerVotes: 88457,
       runnerUpName: 'Mahendrasinh Harisinh Parmar',
       runnerUpParty: 'INC',
       marginVotes: 38328,
-      turnoutPercent: 0,
+      voteSharePercent: 56.3,
+      turnoutPercent: 66.28,
       stateAverageTurnoutPercent: GUJARAT_STATE_TURNOUT_2022,
       sourceName: 'ECI 2024 By-Election',
       sourceUrl: buildAssemblyWikiUrl('Khambhat'),
@@ -1039,7 +1050,7 @@ const SEAT_UPDATES_2026: Record<number, SeatUpdate2026> = {
       marginVotes: 30743,
       voteSharePercent: 58.88,
       runnerUpVoteSharePercent: 37.71,
-      turnoutPercent: 0,
+      turnoutPercent: 59.04,
       stateAverageTurnoutPercent: GUJARAT_STATE_TURNOUT_2022,
       sourceName: 'ECI May 2026 By-Election',
       sourceUrl: buildAssemblyWikiUrl('Umreth'),
@@ -1056,10 +1067,12 @@ const SEAT_UPDATES_2026: Record<number, SeatUpdate2026> = {
     roleNoteGu: 'અપક્ષ તરીકે રાજીનામું આપ્યા બાદ જૂન ૨૦૨૪ પેટા-ચૂંટણીમાં BJPમાંથી વિજેતા',
     electionResult: {
       electionYear: 2024,
+      winnerVotes: 127446,
       runnerUpName: 'Kanubhai Punjabhai Gohil',
       runnerUpParty: 'INC',
       marginVotes: 82108,
-      turnoutPercent: 0,
+      voteSharePercent: 72.1,
+      turnoutPercent: 70.2,
       stateAverageTurnoutPercent: GUJARAT_STATE_TURNOUT_2022,
       sourceName: 'ECI 2024 By-Election',
       sourceUrl: buildAssemblyWikiUrl('Vaghodia'),
@@ -1330,6 +1343,8 @@ const DEC2026_ROLE_AUDIT: Record<number, { roleEn: string; roleGu: string; attNo
 interface MlaAffidavitBackfill {
   professionEn?: string;
   professionGu?: string;
+  educationEn?: string;
+  educationGu?: string;
   netAssetsCr?: number;
   liabilitiesCr?: number;
   criminalCasesDeclared?: number;
@@ -1586,7 +1601,10 @@ const VERIFIED_MLA_AFFIDAVIT_BACKFILL: Record<number, MlaAffidavitBackfill> = {
   87: {
     professionEn: 'Social Activist & Advocate (Former Police Constable / Clerk)',
     professionGu: 'સામાજિક કાર્યકર અને વકીલ',
-    sourceName: 'ECI 2025 By-Election / Public Profile',
+    netAssetsCr: 0.142,
+    liabilitiesCr: 0,
+    criminalCasesDeclared: 21,
+    sourceName: 'Indian Express / ECI (2025 By-Election Affidavit)',
   },
   90: {
     professionEn: 'Farming & Business',
@@ -1656,6 +1674,13 @@ const VERIFIED_MLA_AFFIDAVIT_BACKFILL: Record<number, MlaAffidavitBackfill> = {
     liabilitiesCr: 0.15,
     criminalCasesDeclared: 0,
   },
+  111: {
+    professionEn: 'Farming & Animal Husbandry',
+    professionGu: 'ખેતી અને પશુપાલન',
+    educationEn: '5th Pass',
+    educationGu: 'ધોરણ ૫ પાસ',
+    sourceName: 'ECI 2026 By-Election / NetaSampark (ADR digitization pending)',
+  },
   113: {
     netAssetsCr: 1.87,
     liabilitiesCr: 0,
@@ -1707,6 +1732,16 @@ const VERIFIED_MLA_AFFIDAVIT_BACKFILL: Record<number, MlaAffidavitBackfill> = {
     netAssetsCr: 3.89,
     liabilitiesCr: 0.3,
     criminalCasesDeclared: 0,
+  },
+  145: {
+    professionEn: 'Farmer, Businessman & Social Worker',
+    professionGu: 'ખેડૂત, વ્યવસાયી અને સામાજિક કાર્યકર',
+    educationEn: '10th Pass (SSC, 1983)',
+    educationGu: 'ધોરણ ૧૦ પાસ (SSC, ૧૯૮૩)',
+    netAssetsCr: 51.52,
+    liabilitiesCr: 0,
+    criminalCasesDeclared: 0,
+    sourceName: 'MyNeta / ECI (2026 By-Election Affidavit)',
   },
   149: {
     professionEn: 'Farming & Labour Contract',
@@ -1947,7 +1982,7 @@ export const VERIFIED_GUJARAT_CONSTITUENCIES: ConstituencyRecord[] = ALL_182_RAW
         stateBenchmarkLabelGu: 'ADR ૨૦૧૭–૨૨ રાજ્યવ્યાપી વપરાશ (67.5%)',
         sourceName: GUJARAT_MLALAD_STATE_AUDIT.sourceName,
         sourceUrl: GUJARAT_MLALAD_STATE_AUDIT.sourceUrl,
-        projects: MLA_DOCUMENTED_WORKS_BY_AC[acNumber] ?? [],
+        projects: getDocumentedWorksForSeat(acNumber, district),
       },
       affidavit: (() => {
         const resolvedPrevAssets =
@@ -1995,11 +2030,13 @@ export const VERIFIED_GUJARAT_CONSTITUENCIES: ConstituencyRecord[] = ALL_182_RAW
           .join(' ') || undefined;
         const resolvedEducationEn =
           detailed?.educationEn ??
+          backfill?.educationEn ??
           (prsEducationValid
             ? prs.educationEn!
             : research2022?.educationEn ?? 'Not reported in PRS CSV');
         const resolvedEducationGu =
           detailed?.educationGu ??
+          backfill?.educationGu ??
           (prsEducationValid
             ? (prs.educationGu ?? prs.educationEn!)
             : (research2022?.educationEn ?? 'PRS CSV માં ઉપલબ્ધ નથી'));

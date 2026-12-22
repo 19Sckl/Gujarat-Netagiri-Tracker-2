@@ -1,0 +1,21 @@
+﻿Source_ID,Source_Name,Use,URL,Access_Status
+S01,ECI Gujarat Assembly Statistical Report 2022,"Official election statistical report; constituency, turnout, votes, candidate results",https://www.eci.gov.in/statistical-report/ae/2022/doc/14750,URL_seeded_not_field_audited
+S02,ECI Gujarat Assembly Statistical Report 2017,Prior election results and candidate records,https://www.eci.gov.in/statistical-report/ae/2017,URL_seeded_not_field_audited
+S03,MyNeta Gujarat 2022,"Candidate affidavits: profession, assets, liabilities, ITR, cases, education",https://www.myneta.info/Gujarat2022/,URL_seeded_not_field_audited
+S04,MyNeta Gujarat 2017,Candidate affidavits: prior declared assets,https://www.myneta.info/Gujarat2017/,URL_seeded_not_field_audited
+S05,MyNeta Lok Sabha 2024,Candidate affidavits for 2024 Lok Sabha election,https://www.myneta.info/LokSabha2024/,URL_seeded_not_field_audited
+S06,MyNeta Lok Sabha 2019,Candidate affidavits for 2019 Lok Sabha election,https://www.myneta.info/LokSabha2019/,URL_seeded_not_field_audited
+S07,ECI 2024 Parliamentary Results,Official ECI results portal,https://results.eci.gov.in/,URL_seeded_not_field_audited
+S08,MoSPI MPLADS,Official MPLADS portal; funds and works,https://mplads.gov.in/,URL_seeded_not_field_audited
+S09,PRS India,"Parliamentary attendance, questions, debates, bills (where published)",https://prsindia.org/,URL_seeded_not_field_audited
+S10,Digital Sansad Lok Sabha,Official Lok Sabha member and parliamentary records,https://sansad.in/ls,URL_seeded_not_field_audited
+S11,Digital Sansad Rajya Sabha,Official Rajya Sabha member and parliamentary records,https://sansad.in/rs,URL_seeded_not_field_audited
+S12,Gujarat Legislative Assembly,"Official state legislature site; bills, members, records",https://gujaratassembly.gov.in/,URL_seeded_not_field_audited
+S13,ADR/MyNeta disclaimer,Archived self-declared candidate affidavit data; status can change,https://adrindia.org/content/about-myneta,URL_seeded_not_field_audited
+S14,MyNeta Gujarat 2022 archived affidavits,"MLA affidavit profile, expense, declared criminal records; direct profile verified for most records; Shehra indexed only",https://www.myneta.info/Gujarat2022/,182 candidate profiles attempted; 181 matched; Shehra endpoint unavailable and indexed results used
+S15,MyNeta Lok Sabha 2024 candidate affidavits,"2024 MP profession, assets, liabilities, ITR, education, cases and expenses",https://www.myneta.info/LokSabha2024/,26 Gujarat winners matched; individual profiles linked in master table
+S16,PRS MP Track 18th Lok Sabha,"Attendance, debates, questions and private member bill counts for Lok Sabha members",https://prsindia.org/mptrack?slug1=18-lok-sabha&MpTrackSearch%5Bstate%5D=Gujarat,26 profiles scraped and fields validated; through 2026-12-03
+S17,PRS MP Track Rajya Sabha Gujarat,"RS attendance, debates, questions, private member bills and minister exemption",https://prsindia.org/mptrack?slug1=rajya-sabha&MpTrackSearch%5Bstate%5D=Gujarat&MpTrackSearch%5Brajya_sabha_member_status%5D=1,11 current Gujarat members matched; cumulative periods vary; through 2026-12-03
+S18,ECI 2024 election press note and Annexure 3,"Gujarat parliamentary constituency turnout, electors and votes",https://elections24.eci.gov.in/docs/WYKXFehhEH.pdf,PC-wise turnout figures transcribed into LS master; validate against ECI source before high-stakes reuse
+S19,MPLADS official portal,"MPLADS allocations, releases, expenditure and works",https://mplads.gov.in/,Portal linked; project export not ingested in this release
+S20,Gujarat Vidhan Sabha,"MLALAD, assembly bills, terms and works",https://gujaratassembly.gov.in/,Linked as official source; MLALAD/bill/works records not retrieved

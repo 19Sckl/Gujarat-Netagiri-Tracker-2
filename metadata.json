@@ -1,0 +1,6 @@
+{
+  "name": "Gujarat Netagiri Tracker",
+  "description": "A neutral, bilingual (English & Gujarati) civic transparency tracker for Gujarat's 182 MLAs and 26 Lok Sabha MPs featuring PIN code lookup, cited ECI/MyNeta affidavit disclosures, MLALAD/MPLADS fund tracking, side-by-side comparison, CSV/JSON import, and citizen RTI updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

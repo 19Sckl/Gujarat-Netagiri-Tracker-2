@@ -1,0 +1,22 @@
+﻿Office,Field_or_Group,Requested_Source,Requirement,Units_or_definition
+Assembly,Profession,MyNeta Gujarat 2022 / by-election affidavits,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Net_Assets_Cr,MyNeta Gujarat 2022,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Liabilities_Cr,MyNeta Gujarat 2022,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Previous_Assets_Cr_2017,MyNeta Gujarat 2017,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,ITR_Annual_Income_Lakhs,MyNeta Form 26 ITR table,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Criminal_Cases_Count,MyNeta Gujarat 2022,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Itemized_Criminal_Cases,MyNeta affidavit / court source,required for flagged 11,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Education,MyNeta; validate Umreth Harshadbhai Govindbhai Parmar,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Turnout_Percent,ECI Gujarat 2022 statistical report,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Winner_Votes,ECI Gujarat 2022 statistical report,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Campaign_Spending_Lakhs,ECI candidate expenditure filings,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,MLALAD funds + local works,District Planning Board RTI,optional requested,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Private_Member_Bills,Gujarat Vidhan Sabha published bills only,optional,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Assembly,Term_History,Official legislature / credible history sources,optional,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Lok Sabha,Previous_Assets_Cr_2019,MyNeta Lok Sabha 2019,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Lok Sabha,Itemized_Criminal_Cases,MyNeta affidavit / court source (Banaskantha),required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Lok Sabha,Campaign_Spending_Lakhs,ECI 2024 expenditure filings,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Lok Sabha,MPLADS funds + local works,MoSPI MPLADS / eSAKSHI export,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Lok Sabha,Attendance / Questions / Debates / PMBs,PRS / Digital Sansad; note snapshot cutoff,required,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Rajya Sabha,Private_Member_Bills,Official parliamentary records,optional requested,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.
+Rajya Sabha,MPLADS funds + local works,MoSPI MPLADS / eSAKSHI export,optional requested,See original request; numeric amounts in stated unit. Blank means not researched/not available until status is set.

@@ -1,0 +1,34 @@
+{
+  "gujarat_assembly_2022.csv": {
+    "rows": 182,
+    "Net_Assets_Cr_nonblank": 182,
+    "Previous_Assets_Cr_2017_nonblank": 79,
+    "ITR_Annual_Income_Lakhs_nonblank": 166
+  },
+  "gujarat_lok_sabha_2024.csv": {
+    "rows": 26,
+    "Net_Assets_Cr_2024_nonblank": 26,
+    "Previous_Assets_Cr_2019_nonblank": 11,
+    "Campaign_Spending_Lakhs_nonblank": 26,
+    "Attendance_Pct_nonblank": 26
+  },
+  "gujarat_rajya_sabha_asof_2026-12-22.csv": {
+    "rows": 11
+  },
+  "criminal_case_details.csv": {
+    "rows": 109,
+    "Gujarat_MLA_affidavit_rows": 108,
+    "Lok_Sabha_affidavit_rows": 1
+  },
+  "campaign_spending.csv": {
+    "rows": 208,
+    "Gujarat_MLA_2022": 182,
+    "Lok_Sabha_2024": 26
+  },
+  "parliament_activity.csv": {
+    "rows": 37
+  },
+  "term_history.csv": {
+    "rows": 219
+  }
+}
